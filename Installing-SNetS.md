@@ -1,5 +1,5 @@
 # After downloading the SNetS-master file, extract it and acess the folder, then, type "cmd" in the search bar
-![](https://i.imgur.com/riIZbui.png)
+![](https://i.imgur.com/yDLMAUP.png)
 ***
 # On the console command, type "mvn package", then wait while Maven sets up SNetS
 ![](https://i.imgur.com/VxboVpe.png)
