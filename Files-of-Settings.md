@@ -1,5 +1,5 @@
 # In this tutorial, we are going to describe the files of settings
-## Exist 4 (four) files: network, physicalLayer, simulation and traffic
+## Exist 5 (five) files: network, physicalLayer, simulation, traffic and others
 ### Sintax of file network
 {<br/>
 "guardBand":value,<br/>
@@ -48,24 +48,24 @@
 "integratedRmlsa":"string",<br/>
 "modulationSelection":"string",<br/>
 "regeneratorAssignment":string,<br/>
-"activeMetrics":<br/>
-	{"BlockingProbability":boolean,<br/>
-	 "BandwidthBlockingProbability":boolean,<br/>
-	 "SpectrumUtilization":boolean,<br/>
-	 "SpectrumSizeStatistics":boolean,<br/>
-	 "ExternalFragmentation":boolean,<br/>
-	 "RelativeFragmentation":boolean,<br/>
-	 "TransmittersReceiversRegeneratorsUtilization":boolean,<br/>
+"activeMetrics":{<br/>
+        "BlockingProbability":boolean,<br/>
+ 	 "BandwidthBlockingProbability":boolean,<br/>
+ 	 "SpectrumUtilization":boolean,<br/>
+ 	 "SpectrumSizeStatistics":boolean,<br/>
+ 	 "ExternalFragmentation":boolean,<br/>
+ 	 "RelativeFragmentation":boolean,<br/>
+ 	 "TransmittersReceiversRegeneratorsUtilization":boolean,<br/>
 	 "ModulationUtilization":boolean,<br/>
-	 "ConsumedEnergy":boolean}<br/>,
-         "GroomingStatistics":boolean<br/>
-}
+ 	 "ConsumedEnergy":boolean,<br/>
+        "GroomingStatistics":boolean<br/>
+}}
 ### Sintax of file traffic
 {<br/>
 "requestGenerators":<br/>
 [{"source":"value","destination":"value","arrivalRate":value,"arrivalRateIncrease":value,"holdRate":value,"bandwidth":value}]<br/>
 }
-### Sintax of file traffic
+### Sintax of file others
 {<br/>
 "variables":{"value":"value"}<br/>
 }
