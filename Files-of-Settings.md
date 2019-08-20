@@ -2,13 +2,15 @@
 ## Exist 4 (four) files: network, physicalLayer, simulation and traffic
 ### Sintax of file network
 {
-"guardBand":"value",
-"links": [{"destination":"value","size":value,"slots":value,"source":"value","spectrum":value}]
-"nodes": [{"name":"value","receivers":value,"transmitters":value}]
+"guardBand":value,
+"bvtSpectralAmplitude":value,
+"modulations":[{"name":"value","M":value,"maxRange":value,"SNR":value}],
+"nodes": [{"name":"value","transmitters":value,"receivers":value,"regenerators":value}],
+"links": [{"source":"value","destination":"value","size":value,"slots":value,"spectrum":value}]
 }
 ### Sintax of file pyshicalLayer
 {
-"activeQoT":booleand,
+"activeQoT":boolean,
 "activeQoTForOther":boolean,
 "activeASE":boolean,
 "activeNLI":boolean,
