@@ -1,63 +1,71 @@
 # In this tutorial, we are going to describe the files of settings
 ## Exist 4 (four) files: network, physicalLayer, simulation and traffic
 ### Sintax of file network
-{
-"guardBand":value,
-"bvtSpectralAmplitude":value,
-"modulations":[{"name":"value","M":value,"maxRange":value,"SNR":value}],
-"nodes": [{"name":"value","transmitters":value,"receivers":value,"regenerators":value}],
-"links": [{"source":"value","destination":"value","size":value,"slots":value,"spectrum":value}]
+{<br/>
+"guardBand":value,<br/>
+"bvtSpectralAmplitude":value,<br/>
+"modulations":[{"name":"value","M":value,"maxRange":value,"SNR":value}],<br/>
+"nodes": [{"name":"value","transmitters":value,"receivers":value,"regenerators":value}],<br/>
+"links": [{"source":"value","destination":"value","size":value,"slots":value,"spectrum":value}]<br/>
 }
 ### Sintax of file pyshicalLayer
-{
-"activeQoT":boolean,
-"activeQoTForOther":boolean,
-"activeASE":boolean,
-"activeNLI":boolean,
-"typeOfTestQoT":value,
-"rateOfFEC":value,
-"guardBand":value,
-"power":value,
-"spanLength":value,
-"fiberLoss":value,
-"fiberNonlinearity":value,
-"fiberDispersion":value,
-"dispersionCompensationRatio":value,
-"constantOfPlanck":value,
-"centerFrequency":value,
-"noiseFigureOfOpticalAmplifier":value,
-"powerSaturationOfOpticalAmplifier":value,
-"noiseFactorModelParameterA1":value,
-"noiseFactorModelParameterA2":value,
-"opticalNoiseBandwidth":value
+{<br/>
+"activeQoT":boolean,<br/>
+"activeQoTForOther":boolean,<br/>
+"activeASE":boolean,<br/>
+"activeNLI":boolean,<br/>
+"rateOfFEC":value,<br/>
+"typeOfTestQoT":value,<br/>
+"power":value,<br/>
+"spanLength":value,<br/>
+"fiberLoss":value,<br/>
+"fiberNonlinearity":value,<br/>
+"fiberDispersion":value,<br/>
+"centerFrequency":value,<br/>
+"constantOfPlanck":value,<br/>
+"noiseFigureOfOpticalAmplifier":value,<br/>
+"powerSaturationOfOpticalAmplifier":value,<br/>
+"noiseFactorModelParameterA1":value,<br/>
+"noiseFactorModelParameterA2":value,<br/>
+"typeOfAmplifierGain":value,<br/>
+"amplificationFrequency":value,<br/>
+"switchInsertionLoss":value,<br/>
+"fixedPowerSpectralDensity":boolean,<br/>
+"referenceBandwidthForPowerSpectralDensity":value,<br/>
+"polarizationModes":value<br/>
 }
 ### Sintax of file simulation
-{
-"networkType":value,
-"rmlsaType":value,
-"requests":value,
-"loadPoints":value,
-"replications":value,
-"grooming":"string",
-"routing":"string",
-"spectrumAssignment":"string",
-"integratedRmlsa":"string",
-"modulationSelection":"string",
-"regeneratorAssignment":string,
-"activeMetrics":
-	{"BlockingProbability":boolean,
-	 "BandwidthBlockingProbability":boolean,
-	 "SpectrumUtilization":boolean,
-	 "SpectrumSizeStatistics":boolean,
-	 "ExternalFragmentation":boolean,
-	 "RelativeFragmentation":boolean,
-	 "TransmittersReceiversRegeneratorsUtilization":boolean,
-	 "EnergyConsumption":boolean,
-	 "ModulationUtilization":boolean,
-	 "ConsumedEnergy":boolean}
+{<br/>
+"networkType":value,<br/>
+"rmlsaType":value,<br/>
+"threads":value,<br/>
+"requests":value,<br/>
+"loadPoints":value,<br/>
+"replications":value,<br/>
+"grooming":"string",<br/>
+"routing":"string",<br/>
+"spectrumAssignment":"string",<br/>
+"integratedRmlsa":"string",<br/>
+"modulationSelection":"string",<br/>
+"regeneratorAssignment":string,<br/>
+"activeMetrics":<br/>
+	{"BlockingProbability":boolean,<br/>
+	 "BandwidthBlockingProbability":boolean,<br/>
+	 "SpectrumUtilization":boolean,<br/>
+	 "SpectrumSizeStatistics":boolean,<br/>
+	 "ExternalFragmentation":boolean,<br/>
+	 "RelativeFragmentation":boolean,<br/>
+	 "TransmittersReceiversRegeneratorsUtilization":boolean,<br/>
+	 "ModulationUtilization":boolean,<br/>
+	 "ConsumedEnergy":boolean}<br/>,
+         "GroomingStatistics":boolean<br/>
 }
 ### Sintax of file traffic
-{
-"requestGenerators":
-[{"source":"value","destination":"value","arrivalRate":value,"arrivalRateIncrease":value,"holdRate":value,"bandwidth":value}]
+{<br/>
+"requestGenerators":<br/>
+[{"source":"value","destination":"value","arrivalRate":value,"arrivalRateIncrease":value,"holdRate":value,"bandwidth":value}]<br/>
+}
+### Sintax of file traffic
+{<br/>
+"variables":{"value":"value"}<br/>
 }
